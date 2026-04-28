@@ -1,0 +1,26 @@
+<section
+  class="upload-area"
+  [class.upload-area--active]="dragActive()"
+  [class.upload-area--loading]="loading()"
+  role="region"
+  aria-label="Vault file drop zone"
+  aria-describedby="upload-area-help"
+  [attr.aria-busy]="loading()"
+  [attr.aria-disabled]="loading()"
+  (dragenter)="onDragEnter($event)"
+  (dragover)="onDragOver($event)"
+  (dragleave)="onDragLeave($event)"
+  (drop)="onDrop($event)"
+>
+  <i class="pi pi-cloud-upload upload-area__icon" aria-hidden="true"></i>
+
+  <p id="upload-area-help">Drag and drop your <code>.rsnv</code> file here.</p>
+
+  @if (loading()) {
+    <p role="status" aria-live="polite">Opening dropped vault...</p>
+  }
+
+  @if (error()) {
+    <p role="alert">{{ error() }}</p>
+  }
+</section>

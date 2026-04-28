@@ -1,0 +1,39 @@
+{
+  "format": "RSNV",
+  "version": "0.0.1",
+  "generator": "Simple-Note-Vault",
+  "created": "2026-04-20T10:00:00Z",
+  "checksum": "bdba541060d934b7e69c09c3df36229e5b8f3aa7abf75fb7fcb0c494825549bb",
+  "metadata": {
+    "totalNotes": 2,
+    "totalFolders": 1
+  },
+  "settings": {
+    "theme": "dark",
+    "sidebarCollapsed": false
+  },
+  "vault": [
+    {
+      "id": "f-101",
+      "type": "folder",
+      "name": "Project Alpha",
+      "metadata": { "created": "2024-05-20T10:05:00Z" },
+      "children": [
+        {
+          "id": "n-201",
+          "type": "note",
+          "name": "Brainstorming",
+          "content": "# Ideas\n- Use JSON backbone\n- Add checksums",
+          "metadata": { "tags": ["work", "active"] }
+        }
+      ]
+    },
+    {
+      "id": "n-202",
+      "type": "note",
+      "name": "Quick Links",
+      "content": "Check out my [[n-201|internal link]]",
+      "metadata": { "tags": ["ref"] }
+    }
+  ]
+}

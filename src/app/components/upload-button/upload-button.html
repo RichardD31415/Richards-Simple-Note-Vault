@@ -1,0 +1,17 @@
+<section class="upload-button">
+  <p-button
+    icon="pi pi-folder-open"
+    label="Open Vault"
+    [raised]="true"
+    [disabled]="loading()"
+    (onClick)="openVault()"
+  ></p-button>
+
+  @if (loading()) {
+    <p role="status" aria-live="polite">Opening vault...</p>
+  }
+
+  @if (error()) {
+    <p role="alert">{{ error() }}</p>
+  }
+</section>
